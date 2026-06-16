@@ -230,51 +230,40 @@
     </section>
 
     <section class="section contact-section" id="contact">
-      <div class="container contact-card">
-        <div>
+      <div class="container contact-layout">
+        <div class="contact-info">
           <p class="eyebrow">Контакты</p>
           <h2>Записаться на первое занятие</h2>
           <p>
-            Напишите, в каком классе ученик, какие предметы нужны и что сейчас вызывает больше всего трудностей. Я предложу формат диагностики и примерный план.
+            Заполните короткую заявку: укажите класс ученика, нужные предметы и что сейчас вызывает трудности. После отправки я получу сообщение на почту с темой «Репетиторство».
           </p>
+          <div class="contact-actions">
+            <!-- Замени ссылку ниже на свою реальную ссылку MAX -->
+            <a class="button primary" href="https://max.ru/" target="_blank" rel="noopener">Написать в MAX</a>
+            <a class="button secondary light" href="#request-form">Оставить заявку</a>
+          </div>
         </div>
-        <div class="contact-actions">
-          <!-- Замени ссылки ниже на свои реальные контакты -->
-          <a class="button primary" href="https://max.ru/" target="_blank" rel="noopener">Написать в MAX</a>
-          <button class="button secondary light" type="button" data-open-modal="email-modal">Написать на почту</button>
+
+        <div class="yandex-form-card" id="request-form">
+          <p class="eyebrow">Заявка</p>
+          <h3>Оставить заявку на занятие</h3>
+          <p class="form-note">
+            Форма отправит сообщение на мою почту. Отдельное почтовое приложение открывать не нужно.
+          </p>
+          <script src="https://forms.yandex.ru/_static/embed.js"></script>
+          <iframe
+            class="yandex-form"
+            src="https://forms.yandex.ru/u/6a3194ee1f1eb53a7e1187b8?iframe=1"
+            frameborder="0"
+            name="ya-form-6a3194ee1f1eb53a7e1187b8"
+            width="100%"
+            height="760"
+            title="Заявка на репетиторство"
+          ></iframe>
         </div>
       </div>
     </section>
   </main>
-
-
-
-  <dialog class="modal" id="email-modal" aria-labelledby="email-modal-title">
-    <div class="modal-card">
-      <button class="modal-close" type="button" data-close-modal aria-label="Закрыть окно">×</button>
-      <p class="eyebrow">Заявка</p>
-      <h2 id="email-modal-title">Написать на почту</h2>
-      <p class="modal-text">
-        Укажите свой email и коротко напишите, какой класс, какие предметы нужны и что сейчас вызывает трудности. Тема письма будет фиксированной: «Репетиторство». После отправки откроется почтовое приложение, потому что GitHub Pages не обрабатывает формы сам.
-      </p>
-
-      <form class="contact-form">
-
-        <label>
-          Ваш email
-          <input type="email" name="email" placeholder="example@mail.ru" autocomplete="email" required />
-        </label>
-
-        <label>
-          Сообщение
-          <textarea name="message" rows="6" maxlength="1500" placeholder="Здравствуйте! Ребёнок переходит в 9 класс, нужна подготовка к ОГЭ по математике и информатике..." required></textarea>
-        </label>
-
-        <button class="button primary form-submit" type="submit">Отправить сообщение</button>
-        <p class="form-status" role="status" aria-live="polite">После нажатия откроется почтовое приложение с готовым письмом. Останется нажать «Отправить».</p>
-      </form>
-    </div>
-  </dialog>
 
   <footer class="footer">
     <div class="container footer-inner">
